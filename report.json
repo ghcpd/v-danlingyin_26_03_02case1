@@ -1,0 +1,74 @@
+{
+  "summary": {
+    "total_missing_docs": 8,
+    "high": 4,
+    "medium": 3,
+    "low": 1
+  },
+  "details": [
+    {
+      "id": 1,
+      "feature": "CircuitState type",
+      "code_file": "circuitBreaker.ts",
+      "severity": "High",
+      "description": "Type definition was completely undocumented. No explanation of the three states (CLOSED, OPEN, HALF_OPEN) or when and why the circuit transitions between them.",
+      "reference": "Line 1: export type CircuitState = \"CLOSED\" | \"OPEN\" | \"HALF_OPEN\";"
+    },
+    {
+      "id": 2,
+      "feature": "CircuitBreakerOptions interface",
+      "code_file": "circuitBreaker.ts",
+      "severity": "High",
+      "description": "Interface was exported but had no JSDoc or inline documentation. Properties failureThreshold, recoveryTimeMs, and successThreshold lacked descriptions of their purposes and expected values.",
+      "reference": "Lines 3-7: export interface CircuitBreakerOptions"
+    },
+    {
+      "id": 3,
+      "feature": "Constructor parameters",
+      "code_file": "circuitBreaker.ts",
+      "severity": "High",
+      "description": "CircuitBreaker constructor had no documentation explaining what the options parameter represents or how to configure it.",
+      "reference": "Line 11: constructor(private options: CircuitBreakerOptions)"
+    },
+    {
+      "id": 4,
+      "feature": "README.md content",
+      "code_file": "README.md",
+      "severity": "High",
+      "description": "README was essentially empty—only contained a title and install command. Did not document any of the public APIs (CircuitBreaker class, CircuitState type, CircuitBreakerOptions interface, methods, parameters, or usage patterns).",
+      "reference": "README.md was only 8 lines long"
+    },
+    {
+      "id": 5,
+      "feature": "failureThreshold parameter documentation",
+      "code_file": "circuitBreaker.ts",
+      "severity": "Medium",
+      "description": "This critical configuration option had no documentation explaining what threshold value means, typical values, or when the circuit opens based on this setting.",
+      "reference": "Line 4: failureThreshold: number;"
+    },
+    {
+      "id": 6,
+      "feature": "recoveryTimeMs parameter documentation",
+      "code_file": "circuitBreaker.ts",
+      "severity": "Medium",
+      "description": "The recovery timing parameter was undocumented. No explanation of the unit (milliseconds), typical values, or the behavior during OPEN state.",
+      "reference": "Line 5: recoveryTimeMs: number;"
+    },
+    {
+      "id": 7,
+      "feature": "successThreshold parameter documentation",
+      "code_file": "circuitBreaker.ts",
+      "severity": "Medium",
+      "description": "This parameter had no documentation. Users would not know that it controls the number of consecutive successes needed to recover from HALF_OPEN state.",
+      "reference": "Line 6: successThreshold: number;"
+    },
+    {
+      "id": 8,
+      "feature": "State transition diagram",
+      "code_file": "circuitBreaker.ts",
+      "severity": "Low",
+      "description": "No visual or textual explanation of how the circuit transitions between states (CLOSED→OPEN→HALF_OPEN→CLOSED). This makes it hard for users to understand the complete lifecycle.",
+      "reference": "Overall design pattern not documented anywhere"
+    }
+  ]
+}
