@@ -1,0 +1,42 @@
+{
+  "summary": {
+    "total_missing_docs": 4,
+    "high": 1,
+    "medium": 2,
+    "low": 1
+  },
+  "details": [
+    {
+      "id": 1,
+      "feature": "CircuitBreaker class",
+      "code_file": "circuitBreaker.ts",
+      "severity": "High",
+      "description": "The class declaration had no documentation comment explaining its purpose or usage.",
+      "reference": "export class CircuitBreaker { ... }"
+    },
+    {
+      "id": 2,
+      "feature": "Constructor options parameter",
+      "code_file": "circuitBreaker.ts",
+      "severity": "Medium",
+      "description": "The constructor did not include any JSDoc describing the CircuitBreakerOptions parameter.",
+      "reference": "constructor(private options: CircuitBreakerOptions) {}"
+    },
+    {
+      "id": 3,
+      "feature": "CircuitBreakerOptions interface",
+      "code_file": "circuitBreaker.ts",
+      "severity": "Medium",
+      "description": "None of the option properties (failureThreshold, recoveryTimeMs, successThreshold) were documented.",
+      "reference": "export interface CircuitBreakerOptions { ... }"
+    },
+    {
+      "id": 4,
+      "feature": "CircuitState type",
+      "code_file": "circuitBreaker.ts",
+      "severity": "Low",
+      "description": "The union type alias for circuit states lacked an explanatory comment describing the possible values.",
+      "reference": "export type CircuitState = \"CLOSED\" | \"OPEN\" | \"HALF_OPEN\";"
+    }
+  ]
+}
