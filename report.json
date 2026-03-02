@@ -1,0 +1,42 @@
+{
+  "summary": {
+    "total_missing_docs": 4,
+    "high": 1,
+    "medium": 2,
+    "low": 1
+  },
+  "details": [
+    {
+      "id": 1,
+      "feature": "CircuitBreaker class",
+      "code_file": "circuitBreaker.ts",
+      "severity": "High",
+      "description": "The README lacked any description of the core CircuitBreaker class and how it protects a wrapped operation.",
+      "reference": "README.md should document the CircuitBreaker class, its state machine, and usage examples."
+    },
+    {
+      "id": 2,
+      "feature": "CircuitBreakerOptions interface",
+      "code_file": "circuitBreaker.ts",
+      "severity": "Medium",
+      "description": "The README did not explain the options available (failureThreshold, recoveryTimeMs, successThreshold) or how they affect circuit behavior.",
+      "reference": "README.md should include option definitions and example configuration."
+    },
+    {
+      "id": 3,
+      "feature": "Public methods (call and reset)",
+      "code_file": "circuitBreaker.ts",
+      "severity": "Medium",
+      "description": "The README did not document the public methods `call` and `reset`, including how `call` behaves when the circuit is OPEN or HALF_OPEN.",
+      "reference": "README.md should describe method behavior, error handling, and sample usage."
+    },
+    {
+      "id": 4,
+      "feature": "Source file reference",
+      "code_file": "circuitBreaker.ts",
+      "severity": "Low",
+      "description": "The README did not reference the implementation file (`circuitBreaker.ts`), making it harder for users to locate the source.",
+      "reference": "README.md should explicitly mention that the implementation is in `circuitBreaker.ts`."
+    }
+  ]
+}
