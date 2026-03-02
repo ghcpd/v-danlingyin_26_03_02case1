@@ -1,0 +1,50 @@
+{
+  "summary": {
+    "total_missing_docs": 5,
+    "high": 2,
+    "medium": 2,
+    "low": 1
+  },
+  "details": [
+    {
+      "id": 1,
+      "feature": "CircuitBreaker class",
+      "code_file": "circuitBreaker.ts",
+      "severity": "High",
+      "description": "The public CircuitBreaker class was not documented in README.md, leaving consumers without a clear understanding of how to instantiate and use it.",
+      "reference": "circuitBreaker.ts: export class CircuitBreaker"
+    },
+    {
+      "id": 2,
+      "feature": "CircuitBreakerOptions",
+      "code_file": "circuitBreaker.ts",
+      "severity": "High",
+      "description": "The configuration options were not described, making it unclear what each option controls and what values are required.",
+      "reference": "circuitBreaker.ts: export interface CircuitBreakerOptions"
+    },
+    {
+      "id": 3,
+      "feature": "CircuitState type",
+      "code_file": "circuitBreaker.ts",
+      "severity": "Medium",
+      "description": "The possible circuit states (CLOSED, OPEN, HALF_OPEN) were not explained, which is essential for understanding circuit breaker behavior.",
+      "reference": "circuitBreaker.ts: export type CircuitState"
+    },
+    {
+      "id": 4,
+      "feature": "call() method behavior",
+      "code_file": "circuitBreaker.ts",
+      "severity": "Medium",
+      "description": "The mechanism for short-circuiting, state transitions, and how exceptions are handled was not documented in README.md.",
+      "reference": "circuitBreaker.ts: call<T>(fn: () => T): T"
+    },
+    {
+      "id": 5,
+      "feature": "Usage example",
+      "code_file": "circuitBreaker.ts",
+      "severity": "Low",
+      "description": "No usage example existed, making it harder for users to quickly adopt the library.",
+      "reference": "circuitBreaker.ts: exported API surface and usage patterns"
+    }
+  ]
+}
